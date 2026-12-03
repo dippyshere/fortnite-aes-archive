@@ -80,7 +80,7 @@ AES keys that unlock the main files.
 |:----------------------------------------------------------------------------------------------:|--------------------------------------------------------------------|
 |                                              5.00                                              | 0x81C42E03B21760A5C457C8DB7D52BA066F0633D0891FD9E37CF118F27687924A |
 |                                              5.10                                              | 0x81C42E03B21760A5C457C8DB7D52BA066F0633D0891FD9E37CF118F27687924A |
-|                                              5.20                                              | 0x81C42E03B21760A5C457C8DB7D52BA066F0633D0891FD9E37CF118F27687924A |
+| [5.20](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/dynamic/5.20.md) | 0x81C42E03B21760A5C457C8DB7D52BA066F0633D0891FD9E37CF118F27687924A |
 | [5.21](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/dynamic/5.21.md) | 0x81C42E03B21760A5C457C8DB7D52BA066F0633D0891FD9E37CF118F27687924A |
 |                                              5.30                                              | 0x81C42E03B21760A5C457C8DB7D52BA066F0633D0891FD9E37CF118F27687924A |
 | [5.40](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/dynamic/5.40.md) | 0x81C42E03B21760A5C457C8DB7D52BA066F0633D0891FD9E37CF118F27687924A |
