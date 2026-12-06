@@ -67,7 +67,7 @@ for match in matches:
                 **({"key": key} if key else {})
             })
 
-        row_pattern_2col = re.compile(r'\|\s*([^\|\n]+?)\s*\|\s*([^\|]+?)\s*\|')
+        row_pattern_2col = re.compile(r'^\|\s*([^|\n]+?)\s*\|\s*([^|\n]+?)\s*\|\s*$', re.MULTILINE)
         for row in row_pattern_2col.findall(dynamic_content):
             name, key_guid_cell = row
 
