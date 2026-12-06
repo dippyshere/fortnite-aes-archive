@@ -11,7 +11,7 @@ AES keys that unlock the main files.
 - 40.10 - Present
     - From [Fortnite-API](https://fortnite-api.com/v2/aes), thanks to Marlon.
 
-[Jump to latest](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/readme.md#chapter-7-season-4-override)
+[Jump to latest](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/readme.md#chapter-8-season-1-infinite)
 
 ## Cert
 
@@ -503,4 +503,11 @@ AES keys that unlock the main files.
 |:------------------------------------------------------------------------------------------------:|--------------------------------------------------------------------|
 | [43.00](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/dynamic/43.00.md) | 0x0A46D4982E028432C47576382AC7546F20295EDC667B192C38C6676427F207DB |
 |[43.10](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/dynamic/43.10.md)| 0x793B2FF500691A5384EAE078A6E198BC8D80FF4B057B6416B5261ED97DA384D2 |
-|  43.11  | 0x70FD00FEF54FFD94359B3193509946FB96DCC14FF43067048682A433AE153FE2 |
+|[43.11](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/dynamic/43.11.md)| 0x70FD00FEF54FFD94359B3193509946FB96DCC14FF43067048682A433AE153FE2 |
+
+
+## Chapter 8 Season 1 (Infinite)
+
+| Version | Key                                                                |
+|:------------------------------------------------------------------------------------------------:|--------------------------------------------------------------------|
+| 44.00 | 0x8C4813BD5018A001142A2662F4D09267243BEC69757FD076E0F4FFE63D5D117B |

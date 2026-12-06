@@ -3,11 +3,11 @@
 A collection of main + dynamic AES Keys and GUIDs for Fortnite PAKs.
 ___
 
-### [Latest Key](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/readme.md#chapter-7-season-5-treasure-hunters)
+### [Latest Key](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/readme.md#chapter-8-season-1-infinite)
 
 | Version |                                Key                                 |
 |:-------:|:------------------------------------------------------------------:|
-|  43.11  | 0x70FD00FEF54FFD94359B3193509946FB96DCC14FF43067048682A433AE153FE2 |
+|  44.00  | 0x8C4813BD5018A001142A2662F4D09267243BEC69757FD076E0F4FFE63D5D117B |
 
 ___
 
