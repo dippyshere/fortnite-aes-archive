@@ -510,4 +510,5 @@ AES keys that unlock the main files.
 
 | Version | Key                                                                |
 |:------------------------------------------------------------------------------------------------:|--------------------------------------------------------------------|
-| 44.00 | 0x8C4813BD5018A001142A2662F4D09267243BEC69757FD076E0F4FFE63D5D117B |
+|[44.00](https://github.com/dippyshere/fortnite-aes-archive/blob/master/archive/dynamic/44.00.md)| 0x8C4813BD5018A001142A2662F4D09267243BEC69757FD076E0F4FFE63D5D117B |
+| 44.10 | 0xE75503474AFD1731E1D7B794C23CDBBE4B90F7030B2863CD246F07ABDD0B8CE3 |

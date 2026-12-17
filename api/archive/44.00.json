@@ -1,3 +1,105 @@
 {
-  "mainKey": "0x8C4813BD5018A001142A2662F4D09267243BEC69757FD076E0F4FFE63D5D117B"
+  "mainKey": "0x8C4813BD5018A001142A2662F4D09267243BEC69757FD076E0F4FFE63D5D117B",
+  "dynamicKeys": [
+    {
+      "name": "pakchunk1009-WindowsClient.utoc",
+      "guid": "EEC218F6B87BD06C2C2D174FE2EC4565",
+      "key": "0xBC1311A4EFED89FFB599AFE36BF0E1EE967FDBA474F407B0FDE01050C2DCCBBA"
+    },
+    {
+      "name": "pakchunk1010-WindowsClient.utoc",
+      "guid": "11AB2BB74F2223DA68E1184BCEDC53AD",
+      "key": "0x8073FB99D6D4504D87596C75F05F0D1A5408BD04E91F5C73E7B509AE58768328"
+    },
+    {
+      "name": "pakchunk1011-WindowsClient.utoc",
+      "guid": "15B12916CE1557B69A3F6E35EF72C6F8",
+      "key": "0x9798E80D91DD744F4D643F3B13A2292D1975AF6361578C30C481677DF48E9CF6"
+    },
+    {
+      "name": "pakchunk1012-WindowsClient.utoc",
+      "guid": "1701A7757F103D484D584F3E87152708"
+    },
+    {
+      "name": "pakchunk1013-WindowsClient.utoc",
+      "guid": "24948F97DF44D9D76DD09C3770F0849A"
+    },
+    {
+      "name": "pakchunk1014-WindowsClient.utoc",
+      "guid": "2501B9A5339258B6F12D482242EB96BC",
+      "key": "0x6CEDCDF2D2606948AABE4233CAF5E9EF8A6F057141D3C6B7FDD121441BC227F9"
+    },
+    {
+      "name": "pakchunk1015-WindowsClient.utoc",
+      "guid": "38F9371EF7449EB06EF39E0C3977550A",
+      "key": "0xE270ABA41BD7612D63555F755E9A86AC0912BB1463DCD2817CE09E218FCAF98B"
+    },
+    {
+      "name": "pakchunk1017-WindowsClient.utoc",
+      "guid": "3E64B11EC66D0491D8899AB5CC492E26",
+      "key": "0xFE300B454DE7A8B029DC5F340AFE3676E045271072B00E250D06942408311669"
+    },
+    {
+      "name": "pakchunk1019-WindowsClient.utoc",
+      "guid": "4E04053517E8FEDB2C90A4650D925819",
+      "key": "0x405F5A0090B3CFD274EF3810A0EF21E5F1B2F1E3A262D327D77BA758F707A964"
+    },
+    {
+      "name": "pakchunk1023-WindowsClient.utoc",
+      "guid": "63B8B3A5719F1295BB54BDBE192DFBA4",
+      "key": "0x4454FA18002FA0EE403FDD61F10F8834884EEF91A89A8AEC4774CB5AC84FC107"
+    },
+    {
+      "name": "pakchunk1024-WindowsClient.utoc",
+      "guid": "690C8334ABFB0FC8EDD0873FC35FE8CB",
+      "key": "0x34913DA2F5BECE5A21A898EE4C45028D67ACEDDBFABA482F71BBF140B7411FC6"
+    },
+    {
+      "name": "pakchunk1027-WindowsClient.utoc",
+      "guid": "8237524539A6D61D95255A1A34E3FE06",
+      "key": "0x7B96CD3DCCE85F61D1EF6E55751FE350157013EE930E0FD5635F371D321C10D4"
+    },
+    {
+      "name": "pakchunk1029-WindowsClient.utoc",
+      "guid": "90C4F2044F1E188BF59D949010E9B5CC",
+      "key": "0x484BF1748E47F646CAFD979763A3BDE3E65E2F814595F34306D756133B6C25B2"
+    },
+    {
+      "name": "pakchunk1030-WindowsClient.utoc",
+      "guid": "971B1E90F4B91D6FB3234BC1A32D5C57"
+    },
+    {
+      "name": "pakchunk1031-WindowsClient.utoc",
+      "guid": "980ACF43D2B92B2F29F2FE4D66AB79FE",
+      "key": "0x6587504644C5760253C4440F4674C7E5926F13CFC8E2AEA9F4C7AC538D0CC781"
+    },
+    {
+      "name": "pakchunk1033-WindowsClient.utoc",
+      "guid": "B8EFE0A5D839A2F2D77C4D449F37597A",
+      "key": "0xFE023EDE1ADA4854D50A893EF584430510F7D9FDCF98FC279B95E15D993DAE25"
+    },
+    {
+      "name": "pakchunk1035-WindowsClient.utoc",
+      "guid": "C608A6DDFDF542B6999222F353C49464",
+      "key": "0xDA4CBC237E450BB6300FA43823C3094A2A56DB34CD1283D1F3A5B0D49F4E5D7F"
+    },
+    {
+      "name": "pakchunk1036-WindowsClient.utoc",
+      "guid": "CA68A8E074420A27C79C7C0369593385"
+    },
+    {
+      "name": "pakchunk1039-WindowsClient.utoc",
+      "guid": "DBCAA577BD017AC8CAB2FA6E6182E893"
+    },
+    {
+      "name": "pakchunk1040-WindowsClient.utoc",
+      "guid": "E5F9653CC79E1606C7419E16534AFFBB",
+      "key": "0x03C9034A48F9202D95B59302F0E14375B9A0CE4BDD1F5EC4C473C2A0D628BDB9"
+    },
+    {
+      "name": "pakchunk1041-WindowsClient.utoc",
+      "guid": "E9DA709B5F30B7F2D9B3CE8B567B6D9E",
+      "key": "0xC15B904029903698575C197AE507C9C82C219040E8727C5F366DD4D8176453D6"
+    }
+  ]
 }
